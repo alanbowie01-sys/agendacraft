@@ -1,0 +1,6 @@
+{
+  "name": "Meeting Agenda Crafter",
+  "description": "An interactive, beautiful dashboard helper to design, fine-tune, and run structured meeting agendas from any uploaded document or notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
